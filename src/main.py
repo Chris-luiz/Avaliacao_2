@@ -1,0 +1,30 @@
+from docx import Document
+
+def criar_documento():
+    documento = Document()
+    documento.add_heading("PORTAL FAKE SOLUÇÕES DIGITAIS", level=1)
+    documento.add_heading("FICHA DE CADASTRO", level=2)
+    documento.add_paragraph()
+    documento.add_paragraph("1. Nome:")
+    documento.add_paragraph("____________________________________________________________")
+    documento.add_paragraph("2. Sobrenome:")
+    documento.add_paragraph("____________________________________________________________")
+    documento.add_paragraph("3. CPF:")
+    documento.add_paragraph("____________________________________________________________")
+    documento.add_paragraph("4. E-mail:")
+    documento.add_paragraph("____________________________________________________________")
+    documento.add_paragraph("5. Telefone:")
+    documento.add_paragraph("____________________________________________________________")
+    documento.add_paragraph("6. Data de Nascimento:")
+    documento.add_paragraph("____________________________________________________________")
+    documento.add_paragraph("7. Endereço:")
+    documento.add_paragraph("____________________________________________________________")
+    documento.add_paragraph()
+    documento.add_paragraph("Assinatura:")
+    documento.add_paragraph("____________________________________________________________")
+    documento.add_paragraph()
+    documento.add_paragraph("Data:")
+    documento.add_paragraph("______/______/________")
+    arquivo = "Ficha_Cadastro_Portal_Fake.docx" 
+    documento.save(arquivo)
+    return arquivo

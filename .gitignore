@@ -1,0 +1,11 @@
+.env
+token.pickle
+client_secret.json
+credentials.json
+__pycache__
+*.pyc
+
+Ficha_Cadastro_Portal_Fake.docx
+portal_fake.botproj
+cadastro_extraido.docx
+automacao_portalfake.botproj
