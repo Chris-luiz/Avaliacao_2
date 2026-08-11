@@ -1,26 +1,7 @@
-from drive import (
-    autenticar,
-    conectar_drive,
-    listar_pdfs,
-    baixar_arquivo,
-    mover_arquivo
-)
-
-from sheets import (
-    conectar_sheets,
-    criar_planilha,
-    escrever_dados
-)
-
-from extracao import extrair_dados_pdf
-
-from config import (
-    PASTA_PENDENTES,
-    PASTA_OK,
-    PASTA_DOWNLOADS,
-    PASTA_ARQUIVO_PLANILHAS
-)
-
+from src.drive import (autenticar,conectar_drive,listar_pdfs,baixar_arquivo,mover_arquivo)
+from src.excrever_xlsx import (conectar_sheets,criar_planilha,escrever_dados)
+from src.extrair_pdf import extrair_dados_pdf
+from config import (PASTA_PENDENTES, PASTA_OK, PASTA_DOWNLOADS, PASTA_ARQUIVO_PLANILHAS)
 
 def main():
 
@@ -37,9 +18,7 @@ def main():
         print("Nenhum PDF encontrado.")
         return
 
-    print(
-        f"{len(pdfs)} PDF(s) encontrado(s)"
-    )
+    print(f"{len(pdfs)} PDF(s) encontrado(s)")
 
     for pdf in pdfs:
 
